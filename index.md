@@ -2,7 +2,11 @@
 
 BuildBots LLC, South Florida. Concrete 3D printers, tracked and rail robots, and automation for construction — specs, U.S. pricing, and how to order.
 
+![Gantry concrete printing](images/gantry-printing.jpg)
+
 ## Featured systems
+
+![XN-CYBOT 1500](images/xn-cybot-1500.jpg)
 
 ### XN-CYBOT 1500 — Mobile 6-Axis Concrete 3D Printer
 **$117,000** plus shipping, port duties and delivery. Lead time: 2 months.
@@ -11,8 +15,12 @@ BuildBots LLC, South Florida. Concrete 3D printers, tracked and rail robots, and
 - Automated grinding, optional spraying
 - Mobile chassis, interchangeable end effectors
 
+![XN-CYBOT 2000 tracked robot](images/cybot-2000.jpg)
+
 ### XN-CYBOT 2000 — Tracked Robot
 1500 × 1500 × 1500 mm. Tracked six-axis arm, non-planar printing, cement mortar and clay slurry. Predictive slicing. Message for U.S. pricing.
+
+![XN-CYBOT 2800L rail robot](images/cybot-2800l.jpg)
 
 ### XN-CYBOT 2800L — Rail Robot
 ≥5000 × 1600 × 1500 mm. Rail-mounted six-axis arm for building-scale printing. Predictive slicing. Message for U.S. pricing.
